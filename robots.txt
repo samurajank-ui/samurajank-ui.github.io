@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /zlote-studio-automat/media/
+Disallow: /zlote-studio-automat/raport/
+Sitemap: https://samurajank-ui.github.io/zlote-studio-automat/sitemap.xml
